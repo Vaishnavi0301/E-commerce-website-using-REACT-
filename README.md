@@ -3,9 +3,6 @@
 A Ecommerce Website made with React.js Framework.
 
 
-## Demo
-
-https://reactjs-ecommerce-app.vercel.app/
 
 ## Features
 
@@ -13,37 +10,33 @@ https://reactjs-ecommerce-app.vercel.app/
 - Fully Responsive
 
 
-## Screenshots
-
-![App Screenshot](https://i.ibb.co/fQ293tm/image.png)
-
 
 
 ## Run Locally
 
 Clone the project
 
-```bash
-  git clone https://github.com/ssahibsingh/React_E-Commerce
-```
+bash
+  git clone https://github.com/Vaishnavi0301/E-commerce-website-using-REACT-.git
+
 
 Go to the project directory
 
-```bash
+bash
   cd React_E-Commerce
-```
+
 
 Install dependencies
 
-```bash
+bash
   npm install
-```
+
 
 Start the server
 
-```bash
+bash
   npm start
-```
+
 
 
 
@@ -58,10 +51,3 @@ Start the server
 
 Contributions are always welcome!
 Just raise an issue, we will discuss it.
-
-
-## Feedback
-
-If you have any feedback, please reach out to me [here](https://ssahibsingh.github.io/#contact)
-
-
